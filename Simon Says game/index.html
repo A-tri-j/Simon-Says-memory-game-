@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simon Says Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+<h1 class="game-title">🎮 Simon Game</h1>
+
+  <h2 class="start-text">Press Any Key to Start</h2>
+
+
+  <div class="btn-container">
+    <div class="line-one">
+      <div class="btn red" id="red">1</div>
+      <div class="btn yellow" id="yellow">2</div>
+    </div>
+    <div class="line-two">
+      <div class="btn green" id="green">3</div>
+      <div class="btn purple" id="purple">4</div>
+    </div>
+  </div>
+<h2 id="scoreBoard">Level 0 | High Score: 0</h2>
+<button id="startBtn">▶ Start</button>
+<button id="replayBtn">🔁 Replay</button>
+
+<button id="modeToggle">🌗 Toggle Dark Mode</button>
+<!-- Leaderboard Section -->
+<div class="leaderboard">
+  <h3>🏆 Leaderboard</h3>
+  <ul id="leaderboardList">
+    <!-- Scores will be inserted here dynamically -->
+  </ul>
+</div>
+<div id="leaderboardSection">
+  <h3>🏆 Leaderboard</h3>
+  <ul id="leaderboardList"></ul>
+  <button id="clearLeaderboard">Clear Leaderboard</button>
+</div>
+<!-- 🌍 Footer -->
+<footer>
+  <p>Website created by <strong>Atrij Ghosh</strong> © 2025</p>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

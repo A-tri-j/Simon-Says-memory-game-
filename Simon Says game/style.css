@@ -1,0 +1,390 @@
+/* General Page Styles */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    transition: background-color 0.3s ease;
+}
+
+/* Headings */
+h1 {
+    font-size: 3rem;
+    margin-top: 40px;
+    color: #333;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+/* Button container and rows */
+.btn-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Two horizontal rows for buttons */
+.line-one,
+.line-two {
+    display: flex;
+}
+
+/* Button styling */
+.btn {
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    color: white;
+}
+
+/* Specific button colors */
+.red {
+    background-color: #d95980;
+}
+
+.yellow {
+    background-color: #f99b45;
+}
+
+.green {
+    background-color: #63aac0;
+}
+
+.purple {
+    background-color: #819ff9;
+}
+
+/* Flash effect for system-generated sequence */
+.flash {
+    background-color: white !important;
+    color: black;
+    transform: scale(1.1);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Flash effect for user clicks */
+.userflash {
+    background-color: #baffc9 !important;
+    color: black;
+    transform: scale(1.1);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Game over effect */
+body.game-over {
+    background-color: #ff4c4c;
+}
+
+/* Hover effect (optional for fun) */
+.btn:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+    .btn {
+        width: 120px;
+        height: 120px;
+        font-size: 1.5rem;
+        margin: 5px;
+    }
+}
+
+/* General Page Styles */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode */
+body.dark-mode {
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+}
+
+/* Headings */
+h1 {
+    font-size: 3rem;
+    margin-top: 20px;
+    color: #333;
+}
+
+body.dark-mode h1 {
+    color: #f9f9f9;
+}
+
+#scoreBoard {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+body.dark-mode #scoreBoard {
+    color: #ccc;
+}
+
+/* Button container and rows */
+.btn-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Two horizontal rows for game buttons */
+.line-one,
+.line-two {
+    display: flex;
+}
+
+/* Game buttons */
+.btn {
+    height: 150px;
+    width: 150px;
+    border-radius: 20%;
+    border: 8px solid black;
+    margin: 10px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    color: white;
+}
+
+/* Specific button colors */
+.red {
+    background-color: #d95980;
+}
+.yellow {
+    background-color: #f99b45;
+}
+.green {
+    background-color: #63aac0;
+}
+.purple {
+    background-color: #819ff9;
+}
+
+/* Flash effect for system-generated sequence */
+.flash {
+    background-color: white !important;
+    color: black;
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Flash effect for user clicks */
+.userflash {
+    background-color: #baffc9 !important;
+    color: black;
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Game over effect */
+body.game-over {
+    background-color: #ff4c4c;
+}
+
+/* Control buttons */
+#startBtn, 
+#replayBtn, 
+#modeToggle {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: #333;
+    color: white;
+}
+
+#startBtn:hover,
+#replayBtn:hover,
+#modeToggle:hover {
+    transform: scale(1.1);
+    background-color: #555;
+}
+
+/* Strict mode toggle */
+label {
+    font-size: 1rem;
+    margin: 10px;
+    cursor: pointer;
+}
+input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+/* Dark mode buttons */
+body.dark-mode #startBtn,
+body.dark-mode #replayBtn,
+body.dark-mode #modeToggle {
+    background-color: #f9f9f9;
+    color: #222;
+}
+
+body.dark-mode #startBtn:hover,
+body.dark-mode #replayBtn:hover,
+body.dark-mode #modeToggle:hover {
+    background-color: #ccc;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+    .btn {
+        width: 100px;
+        height: 100px;
+        font-size: 1rem;
+        margin: 5px;
+    }
+
+    #startBtn, 
+    #replayBtn, 
+    #modeToggle {
+        font-size: 0.9rem;
+        padding: 8px 15px;
+    }
+}
+/* Leaderboard Styles */
+.leaderboard {
+  margin: 30px auto;
+  padding: 20px;
+  max-width: 300px;
+  background: #ffffff;
+  border: 3px solid #333;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.leaderboard h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.leaderboard ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.leaderboard li {
+  background: #f5f5f5;
+  margin: 6px 0;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  color: #444;
+}
+
+.leaderboard li:nth-child(1) {
+  background: gold;
+  color: #000;
+}
+
+.leaderboard li:nth-child(2) {
+  background: silver;
+  color: #000;
+}
+
+.leaderboard li:nth-child(3) {
+  background: #cd7f32; /* Bronze */
+  color: #fff;
+}
+
+/* 🥇 Medal Colors (Right side) */
+#leaderboardList li::after {
+  margin-left: 8px;
+}
+
+#leaderboardList li:nth-child(1)::after {
+  content: "🥇";
+}
+#leaderboardList li:nth-child(2)::after {
+  content: "🥈";
+}
+#leaderboardList li:nth-child(3)::after {
+  content: "🥉";
+}
+
+.game-title {
+  font-size: 3rem;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 15px;
+
+  /* Simple Gradient Text */
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* Clean Shadow */
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+
+  letter-spacing: 2px;
+}
+
+.start-text {
+  font-size: 1.5rem;
+  font-weight: 500;
+  text-align: center;
+  margin-top: 10px;
+
+  color: #444;
+  letter-spacing: 1px;
+
+  /* Subtle fade-in animation */
+  animation: fadeBlink 2s infinite;
+}
+
+@keyframes fadeBlink {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 1; }
+}
+
+footer {
+  margin-top: 40px;
+  padding: 15px;
+  background: #333;
+  color: #fff;
+  text-align: center;
+  font-size: 1rem;
+  border-top: 3px solid #555;
+}
+
+footer strong {
+  color: #f9d342;
+}
+
